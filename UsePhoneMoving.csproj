@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Description>Keep walking or driving while your phone is open, and hold middle mouse to look around. Client-side only: co-op friends do not need it.</Description>
   </PropertyGroup>
   <ItemGroup>
